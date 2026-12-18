@@ -73,7 +73,7 @@ export default function PosterCard({
             </span>
           )}
         </div>
-        <button ref={infoButtonRef} type="button" aria-label={`More info about ${title}`} aria-haspopup="dialog" onClick={onInfo} className={`absolute top-1 right-1 z-20 ${actionClass}`}>
+        <button ref={infoButtonRef} type="button" aria-label={`More info about ${title}`} aria-haspopup="dialog" onClick={onInfo} className={`absolute top-1 right-1 z-20 cursor-pointer ${actionClass}`}>
           <Info className="size-4" aria-hidden="true" />
         </button>
         <Link href={watchHref} prefetch={false} aria-label={`Watch ${title}`} className={`absolute bottom-8 left-1/2 z-20 -translate-x-1/2 ${actionClass} pointer-fine:opacity-0 group-hover/poster:opacity-100 focus-visible:opacity-100`}>
