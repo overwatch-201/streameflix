@@ -33,9 +33,10 @@ interface TVInfoModalProps {
   show: TVShow;
   open: boolean;
   onClose: () => void;
+  onCloseAutoFocus?: (event: Event) => void;
 }
 
-export default function TVInfoModal({ show, open, onClose }: TVInfoModalProps) {
+export default function TVInfoModal({ show, open, onClose, onCloseAutoFocus }: TVInfoModalProps) {
   const [showDetails, setShowDetails] = useState<any>(null);
   const [credits, setCredits] = useState<any>(null);
   const [selectedSeason, setSelectedSeason] = useState<number>(1);
@@ -146,7 +147,7 @@ export default function TVInfoModal({ show, open, onClose }: TVInfoModalProps) {
 
   return (
     <Dialog open={open} onOpenChange={onClose}>
-      <DialogContent className="max-w-2xl sm:max-w-6xl w-full max-h-[90vh] overflow-y-auto bg-gray-900 border-gray-700 text-white">
+      <DialogContent onCloseAutoFocus={onCloseAutoFocus} className="max-w-2xl sm:max-w-6xl w-full max-h-[90vh] overflow-y-auto bg-gray-900 border-gray-700 text-white">
         <DialogHeader>
           <DialogTitle className="text-2xl font-bold">{show.name}</DialogTitle>
           <DialogDescription className="sr-only">

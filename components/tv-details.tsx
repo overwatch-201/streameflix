@@ -210,40 +210,40 @@ export default function TVDetails({ show, credits, videos }: TVDetailsProps) {
                 </div>
 
                 <Tabs defaultValue="overview" className="w-full">
-                  <TabsList className="flex overflow-x-auto lg:grid w-full lg:grid-cols-6 bg-gray-800/90 backdrop-blur-sm scrollbar-none rounded-xl p-1 gap-1 border border-white/5">
+                  <TabsList className="grid h-auto w-full grid-cols-3 gap-1 rounded-xl border border-white/10 bg-gray-800/90 p-1 sm:grid-cols-6">
                     <TabsTrigger
                       value="overview"
-                      className="shrink-0 px-3 sm:px-4 py-1.5 text-white data-[state=active]:bg-red-600 rounded-lg text-xs sm:text-sm font-medium transition-colors"
+                      className="h-11 min-w-0 px-1 text-xs text-gray-300 hover:text-white dark:data-[state=active]:bg-red-600 dark:data-[state=active]:text-white sm:text-sm"
                     >
                       Overview
                     </TabsTrigger>
                     <TabsTrigger
                       value="episodes"
-                      className="shrink-0 px-3 sm:px-4 py-1.5 text-white data-[state=active]:bg-red-600 rounded-lg text-xs sm:text-sm font-medium transition-colors"
+                      className="h-11 min-w-0 px-1 text-xs text-gray-300 hover:text-white dark:data-[state=active]:bg-red-600 dark:data-[state=active]:text-white sm:text-sm"
                     >
                       Episodes
                     </TabsTrigger>
                     <TabsTrigger
                       value="cast"
-                      className="shrink-0 px-3 sm:px-4 py-1.5 text-white data-[state=active]:bg-red-600 rounded-lg text-xs sm:text-sm font-medium transition-colors"
+                      className="h-11 min-w-0 px-1 text-xs text-gray-300 hover:text-white dark:data-[state=active]:bg-red-600 dark:data-[state=active]:text-white sm:text-sm"
                     >
                       Cast
                     </TabsTrigger>
                     <TabsTrigger
                       value="trailer"
-                      className="shrink-0 px-3 sm:px-4 py-1.5 text-white data-[state=active]:bg-red-600 rounded-lg text-xs sm:text-sm font-medium transition-colors"
+                      className="h-11 min-w-0 px-1 text-xs text-gray-300 hover:text-white dark:data-[state=active]:bg-red-600 dark:data-[state=active]:text-white sm:text-sm"
                     >
                       Trailer
                     </TabsTrigger>
                     <TabsTrigger
                       value="discussion"
-                      className="shrink-0 px-3 sm:px-4 py-1.5 text-white data-[state=active]:bg-red-600 rounded-lg text-xs sm:text-sm font-medium transition-colors"
+                      className="h-11 min-w-0 px-1 text-xs text-gray-300 hover:text-white dark:data-[state=active]:bg-red-600 dark:data-[state=active]:text-white sm:text-sm"
                     >
                       Discussion
                     </TabsTrigger>
                     <TabsTrigger
                       value="reviews"
-                      className="shrink-0 px-3 sm:px-4 py-1.5 text-white data-[state=active]:bg-red-600 rounded-lg text-xs sm:text-sm font-medium transition-colors"
+                      className="h-11 min-w-0 px-1 text-xs text-gray-300 hover:text-white dark:data-[state=active]:bg-red-600 dark:data-[state=active]:text-white sm:text-sm"
                     >
                       Reviews
                     </TabsTrigger>

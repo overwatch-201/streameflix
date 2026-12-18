@@ -27,9 +27,10 @@ interface MovieInfoModalProps {
   movie: Movie
   open: boolean
   onClose: () => void
+  onCloseAutoFocus?: (event: Event) => void
 }
 
-export default function MovieInfoModal({ movie, open, onClose }: MovieInfoModalProps) {
+export default function MovieInfoModal({ movie, open, onClose, onCloseAutoFocus }: MovieInfoModalProps) {
   const [movieDetails, setMovieDetails] = useState<any>(null)
   const [credits, setCredits] = useState<any>(null)
   const [isLoading, setIsLoading] = useState(false)
@@ -106,7 +107,7 @@ export default function MovieInfoModal({ movie, open, onClose }: MovieInfoModalP
 
   return (
     <Dialog open={open} onOpenChange={onClose}>
-      <DialogContent className="max-w-2xl sm:max-w-4xl w-full max-h-[90vh] overflow-y-auto bg-gray-900 border-gray-700 text-white">
+      <DialogContent onCloseAutoFocus={onCloseAutoFocus} className="max-w-2xl sm:max-w-4xl w-full max-h-[90vh] overflow-y-auto bg-gray-900 border-gray-700 text-white">
         <DialogHeader>
           <DialogTitle className="text-2xl font-bold">{movie.title}</DialogTitle>
           <DialogDescription className="sr-only">
